@@ -1,8 +1,0 @@
-# Core runtime and exact Ultralytics version for CA-DCF-Net
-ultralytics==8.3.162
-torch>=2.1.0
-torchvision>=0.16.0
-numpy>=1.24.0
-pandas>=2.0.0
-PyYAML>=6.0
-Pillow>=10.0.0
