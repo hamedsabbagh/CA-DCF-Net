@@ -1,0 +1,115 @@
+{
+  "dataset": "ChestX-Det (13-class) to VinDr-CXR (14-class) Nine-Category Harmonized Zero-Shot Evaluation",
+  "reference": {
+    "manuscript_sections": [
+      "Section 4.1",
+      "Section 4.3.E",
+      "Section 4.6.5",
+      "Table 8",
+      "Supplementary Table S2"
+    ],
+    "chestxdet_taxonomy_classes": 13,
+    "chestxdet_test_radiographs": 553,
+    "vindr_taxonomy_classes": 14
+  },
+  "num_compatible_classes": 9,
+  "canonical_evaluation_classes": [
+    "Atelectasis",
+    "Calcification",
+    "Cardiomegaly",
+    "Consolidation",
+    "Pleural effusion",
+    "Pulmonary fibrosis",
+    "Nodule/Mass",
+    "Pleural thickening",
+    "Pneumothorax"
+  ],
+  "one_to_one_mappings": {
+    "Atelectasis": "Atelectasis",
+    "Calcification": "Calcification",
+    "Cardiomegaly": "Cardiomegaly",
+    "Consolidation": "Consolidation",
+    "Effusion": "Pleural effusion",
+    "Fibrosis": "Pulmonary fibrosis",
+    "Pleural Thickening": "Pleural thickening",
+    "Pneumothorax": "Pneumothorax"
+  },
+  "many_to_one_mappings": {
+    "Nodule/Mass": [
+      "Nodule",
+      "Diffuse Nodule",
+      "Mass"
+    ]
+  },
+  "excluded_chestxdet_gt_classes": [
+    "Emphysema",
+    "Fracture"
+  ],
+  "excluded_vindr_prediction_classes": [
+    "Aortic enlargement",
+    "ILD",
+    "Infiltration",
+    "Lung Opacity",
+    "Other lesion"
+  ],
+  "vindr_class_id_to_canonical": {
+    "0": "Aortic enlargement",
+    "1": "Atelectasis",
+    "2": "Calcification",
+    "3": "Cardiomegaly",
+    "4": "Consolidation",
+    "5": "ILD",
+    "6": "Infiltration",
+    "7": "Lung Opacity",
+    "8": "Nodule/Mass",
+    "9": "Other lesion",
+    "10": "Pleural effusion",
+    "11": "Pleural thickening",
+    "12": "Pneumothorax",
+    "13": "Pulmonary fibrosis"
+  },
+  "reference_external_gt_box_counts": {
+    "Atelectasis": 51,
+    "Calcification": 67,
+    "Cardiomegaly": 70,
+    "Consolidation": 453,
+    "Pleural effusion": 376,
+    "Pulmonary fibrosis": 120,
+    "Nodule/Mass": {
+      "total": 267,
+      "breakdown": {
+        "Nodule": 170,
+        "Diffuse Nodule": 63,
+        "Mass": 34
+      }
+    },
+    "Pleural thickening": 105,
+    "Pneumothorax": 42,
+    "compatible_total": 1551,
+    "excluded": {
+      "Emphysema": 66,
+      "Fracture": 115,
+      "excluded_total": 181
+    },
+    "all_13_classes_total": 1732
+  },
+  "evaluation_rules": {
+    "retain_all_test_radiographs": true,
+    "total_test_radiographs_evaluated": 553,
+    "merge_remapped_gt_boxes": false,
+    "matching_iou_threshold": 0.5,
+    "ap_interpolation_points": 101,
+    "ap_reference_implementation": "ultralytics==8.3.162",
+    "map_confidence_floor": 0.001,
+    "per_stream_nms_iou": 0.7,
+    "per_stream_multi_label_nms": true,
+    "max_det_per_image": 300,
+    "dual_stream_global_nms_tau_iou": 0.6,
+    "operating_confidence_threshold_sconf": 0.13,
+    "sconf_applies_to_map": false,
+    "sconf_applies_to_operating_prf1": true,
+    "bootstrap_replicates": 1000,
+    "bootstrap_rng_seed": 0,
+    "bootstrap_level": "image"
+  }
+}
