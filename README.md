@@ -181,7 +181,7 @@ python eval/paired_bootstrap_ci.py \
 
 ## 5. Pretrained Weights & Clinical Safety Policy
 
-This software is intended strictly for **academic research and methodological reproducibility**. To prevent unvalidated clinical or diagnostic deployment, pretrained binary model weights (`.pt` checkpoints) are **not** redistributed in this repository. All custom architectural definitions, Gabor filter initialization routines, training hyperparameter configurations, dual-stream late-fusion code, label harmonization rules, and statistical evaluation scripts are openly archived to enable full end-to-end reproduction from publicly accessible datasets.
+This software is intended strictly for **academic research and methodological reproducibility**. To prevent unvalidated clinical or diagnostic deployment, pretrained binary model weights (`.pt` checkpoints) are **not** redistributed in this repository. All custom architectural definitions, Gabor filter initialization routines, training hyperparameter configurations, dual-stream late-fusion code, label harmonization rules, and statistical evaluation scripts are openly archived to support independent reimplementation, retraining, and methodological evaluation from publicly accessible datasets.
 
 ---
 
@@ -203,6 +203,6 @@ If you use this codebase in your research, please cite our paper and the archive
   author  = {Ghasemi, Melika and Ghaffari, Hamid Reza and SabbaghGol, Hamed},
   journal = {Computer Methods and Programs in Biomedicine},
   year    = {2026},
-  note    = {Code archive DOI: 10.5281/zenodo.XXXXXXX}
+  note    = {Archived on Zenodo (v1.0.0)}
 }
 ```
